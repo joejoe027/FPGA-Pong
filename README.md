@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/19f3177e-4c03-4e1e-a227-584e3410a664
 - **Game logic in hardware:** a three state controller (serve, play, goal) with paddle movement, wall and paddle collisions and scoring through the side openings.
 - **Verified on hardware** with ChipScope captures and on a real monitor.
 
-## On the board
+## Main States
 
 <div align="center">
 
