@@ -9,7 +9,6 @@ https://github.com/user-attachments/assets/19f3177e-4c03-4e1e-a227-584e3410a664
 - **Custom VGA controller:** a 25 MHz pixel clock, horizontal and vertical counters and sync pulses, all generated from the 50 MHz board clock.
 - **Game logic in hardware:** a three state controller (serve, play, goal) with paddle movement, wall and paddle collisions and scoring through the side openings.
 - **Verified on hardware** with ChipScope captures and on a real monitor.
-- **Self-checking testbenches** that run in GHDL, without the board or ISE.
 
 ## On the board
 
@@ -48,22 +47,9 @@ Several lines in a row, with the vertical counter counting up:
 
 ![Vertical counter capture](docs/images/lines.png)
 
-## Testbenches
-
-Install [GHDL](https://github.com/ghdl/ghdl), then run:
-
-```
-sh sim/run.sh
-```
-
-It takes a few minutes.
-
-- `game_tb` checks the serve, paddle controls, borders, bounces, scoring and restart. It uses a copy of the design with a faster game update so it can be simulated quickly. All checks pass.
-- `vga_tb` checks the timing and picture of the unchanged design against the standard 640 × 480 values.
-
 ## Known limitation
 
-The counters run one step longer than the standard, which `vga_tb` reports as failures. The monitor still displays the game.
+The counters run one step longer than the standard. The monitor still displays the game.
 
 <div align="center">
 
@@ -82,7 +68,6 @@ hdl/vga_controller.vhd   The whole design
 Main.ucf                 Pin assignments
 Pong.xise                ISE project
 ipcore_dir/              ChipScope core settings
-sim/                     Testbenches
 docs/                    Report and images
 ```
 
