@@ -1,7 +1,3 @@
-
-
-Uploading pong_demo.mp4…
-
 # FPGA Pong: VGA Game Processor in VHDL
 
 A two player Pong style game on a Xilinx Spartan-3E FPGA, drawn on a 640 × 480 VGA monitor. The video timing, game logic and drawing are all done in VHDL, with no processor.
