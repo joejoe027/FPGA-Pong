@@ -3,7 +3,9 @@
 A two player Pong style game on a Xilinx Spartan-3E FPGA, drawn on a 640 × 480 VGA monitor. The video timing, game logic and drawing are all done in VHDL, with no processor.
 
 <p align="center">
-  <img src="docs/images/serve.jpg" width="600" alt="The game running on a monitor">
+  <a href="docs/pong_demo.mp4"><img src="docs/images/demo.webp" width="600" alt="The game running on a monitor"></a>
+  <br>
+  <a href="docs/pong_demo.mp4">Watch the full video</a>
 </p>
 
 ## Highlights
